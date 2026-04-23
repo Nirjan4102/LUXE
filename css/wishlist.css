@@ -1,0 +1,6 @@
+/* LUXE — Wishlist Page */
+.wishlist-page { padding: var(--sp-10) 0 var(--sp-20); }
+.wishlist-page h1 { font-family: var(--font-display); font-size: var(--fs-3xl); font-weight: var(--fw-semibold); margin-bottom: var(--sp-8); }
+.wishlist-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--sp-6); }
+@media (max-width: 1024px) { .wishlist-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .wishlist-grid { grid-template-columns: 1fr; } }

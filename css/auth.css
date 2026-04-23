@@ -1,0 +1,15 @@
+/* LUXE — Auth Modal */
+.auth-modal { position: fixed; inset: 0; z-index: var(--z-modal); display: flex; align-items: center; justify-content: center; background: var(--clr-overlay-heavy); opacity: 0; visibility: hidden; transition: all var(--duration-base); }
+.auth-modal.open { opacity: 1; visibility: visible; }
+.auth-card { width: 420px; max-width: 90vw; background: var(--clr-bg-elevated); border: 1px solid var(--clr-border); border-radius: var(--radius-xl); padding: var(--sp-10); transform: scale(0.95) translateY(20px); transition: transform var(--duration-slow) var(--ease-spring); }
+.auth-modal.open .auth-card { transform: scale(1) translateY(0); }
+.auth-close { position: absolute; top: var(--sp-4); right: var(--sp-4); font-size: var(--fs-lg); color: var(--clr-text-tertiary); cursor: pointer; }
+.auth-close:hover { color: var(--clr-text-primary); }
+.auth-card { position: relative; }
+.auth-card h2 { font-family: var(--font-display); font-size: var(--fs-2xl); text-align: center; margin-bottom: var(--sp-2); }
+.auth-card .auth-subtitle { text-align: center; color: var(--clr-text-secondary); font-size: var(--fs-sm); margin-bottom: var(--sp-8); }
+.auth-tabs { display: flex; gap: var(--sp-1); margin-bottom: var(--sp-6); background: var(--clr-bg-tertiary); border-radius: var(--radius-md); padding: 3px; }
+.auth-tab { flex: 1; padding: var(--sp-2); text-align: center; font-size: var(--fs-sm); font-weight: var(--fw-medium); border-radius: var(--radius-sm); cursor: pointer; transition: all var(--duration-base); color: var(--clr-text-secondary); }
+.auth-tab.active { background: var(--clr-gold); color: var(--clr-bg-primary); }
+.auth-form { display: flex; flex-direction: column; gap: var(--sp-4); }
+.auth-form .btn { margin-top: var(--sp-2); }
